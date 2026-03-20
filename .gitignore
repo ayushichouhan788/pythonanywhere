@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+staticfiles_build/
+media/
+*.log
+dump/
+db.sqlite3

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ayushi chouhan</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-danger-subtle container-fluid">
+<nav class="navbar navbar-expand-lg text-bg-info">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{% url "home" %}">Home</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url "historical" %}">Historical</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url "temple" %}">Temple</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url "contact" %}">Contact</a>
+        </li>      
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <h2 class="mb-4 text-center">Contact Us</h2>
+            {% if success_message %}
+              <div class="alert alert-success" role="alert">
+                {{ success_message }}
+              </div>
+            {% endif %}
+
+            <form method="post" class="card p-4 shadow-sm bg-white">
+              {% csrf_token %}
+              {{ form.as_p }}
+              <button type="submit" class="btn btn-info w-100">Send Message</button>
+            </form>
+        </div>
+    </div>
+</div>
+</section>
+<footer class="text-center text-lg-start bg-black text-white">
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    <div class="me-5 d-none d-lg-block">
+      <span>Get connected with us on social networks:</span>
+    </div>
+    <div>
+      <a href="https://www.google.com" class="me-4 text-reset">
+        <i class="fab fa-google"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.github.com" class="me-4 text-reset">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+  </section>
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <div class="row mt-3">
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>Name
+          </h6>
+          <p>
+            Ayushi Chouhan
+          </p>
+        </div>
+        
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">
+            Useful links
+          </h6>
+          <p>
+            <a href="{% url "home" %}" class="text-reset">Home</a>
+          </p>
+          <p>
+            <a href="{% url "historical" %}" class="text-reset">Historical</a>
+          </p>
+          <p>
+            <a href="{% url "temple" %}" class="text-reset">Temple</a>
+          </p>
+          <p>
+            <a href="{% url "contact" %}" class="text-reset">Contact</a>
+          </p>
+        </div>
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i>Bhopal Madhya Pradesh 464990 </p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            ayushichouhan024@gmail.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> +91 8518960578</p>
+          <p><i class="fas fa-print me-3"></i> +91 8518960578</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="https://mdbootstrap.com/">Ayushi Chouhan</a>
+  </div>
+</footer>
+ 
+
+
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

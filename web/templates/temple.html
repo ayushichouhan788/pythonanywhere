@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ayushi chouhan</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg text-bg-info">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="{% url "home" %}">Home</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{% url "historical" %}">Historical</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url "temple" %}">Temple</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url "contact" %}">Contact</a>
+        </li>      
+      </ul>
+    </div>
+  </div>
+</nav>
+<section>
+
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="{% static "bhojpur.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BHOJPUR TEMPLE</h5>
+        <p class="card-text">Commissioned by Raja Bhoj, this incomplete temple is dedicated to Lord Shiva and is renowned for housing one of the largest Shiva Lingams in the world, carved from a single stone. The temple, built without mortar, is a masterpiece of early medieval engineering and stone craftsmanship..</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static "bhojpur2.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BHOJPUR TEMPLE</h5>
+        <p class="card-text">The Bhojeshwar Temple in Bhojpur, Madhya Pradesh, is an 11th-century, unfinished Hindu shrine dedicated to Lord Shiva, built by the Paramara King Bhoja (r. 1010–1055 AD)</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static "bhojpur3.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BHOJPUR TEMPLE</h5>
+        <p class="card-text">The Bhojpur Temple (also known as the Bhojeshwar Temple) is a remarkable but unfinished 11th-century monument dedicated to Lord Shiva.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static "bhojpur4.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">BHOJPUR TEMPLE</h5>
+        <p class="card-text">Material: Built using large blocks of local red sandstone and limestone</p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="row row-cols-1 row-cols-md-2 g-4" >
+  <div class="col">
+    <div class="card">
+      <img src="{% static "birla mandir.png" %}" class="card-img-top" alt="">
+      <div class="card-body">
+        <h5 class="card-title">birla mandir</h5>
+        <p class="card-text">Built by the industrialist Birla family and inaugurated in 1964, the Birla Mandir (Laxmi Narayan Temple) in Bhopal is a प्रमुख landmark situated atop the Arera Hills. The temple, made of white marble and sandstone, features a main shrine dedicated to Vishnu and Lakshmi, with panoramic views of the city.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static "birla mandir1.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">birla mandir bhopal</h5>
+        <p class="card-text">Construction & History: The foundation stone was laid in 1960 by then-Chief Minister Kailash Nath Katju, and it was inaugurated in 1964. The land for the temple was provided to the Birla family on the condition of building a large temple in the area.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static "birla mandir2.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">birla mandir bhopal</h5>
+        <p class="card-text">Architecture: The temple is built in the Nagara style, using high-quality white marble and sand-yellowish stone. It features three large domes representing different approaches to religion.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="{% static "birla mandir3.png" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">birla mandir bhopal</h5>
+        <p class="card-text">Location: Perched on the highest point of Arera Hills, it provides a scenic, panoramic view of the surrounding Bhopal city and lakes.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="col">
+    <div class="card">
+      <img src="{% static "birla-mandir-bhopal.jpg" %}" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">birla mandir bhopal</h5>
+        <p class="card-text">Built by the Birla family, this magnificent structure is dedicated to Goddess Lakshmi and Lord Vishnu, offering panoramic views of the city, including the Lower Lake and old Bhopal.</p>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center text-lg-start bg-black text-white">
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    <div class="me-5 d-none d-lg-block">
+      <span>Get connected with us on social networks:</span>
+    </div>
+    <div>
+      <a href="https://www.google.com" class="me-4 text-reset">
+        <i class="fab fa-google"></i>
+      </a>
+      <a href="https://www.instagram.com/" class="me-4 text-reset">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.github.com" class="me-4 text-reset">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+  </section>
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <div class="row mt-3">
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>Name
+          </h6>
+          <p>
+            Ayushi Chouhan
+          </p>
+        </div>
+        
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">
+            Useful links
+          </h6>
+          <p>
+            <a href="{% url "home" %}" class="text-reset">Home</a>
+          </p>
+          <p>
+            <a href="{% url "historical" %}" class="text-reset">Historical</a>
+          </p>
+          <p>
+            <a href="{% url "temple" %}" class="text-reset">Temple</a>
+          </p>
+          <p>
+            <a href="{% url "contact" %}" class="text-reset">Contact</a>
+          </p>
+        </div>
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i>Bhopal Madhya Pradesh 464990 </p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            ayushichouhan024@gmail.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> +91 8518960578</p>
+          <p><i class="fas fa-print me-3"></i> +91 8518960578</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="https://mdbootstrap.com/">Ayushi Chouhan</a>
+  </div>
+</footer>
+ 
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+</body>
+</html>
